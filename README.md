@@ -53,4 +53,5 @@ Toda a documentação do projeto está organizada em módulos diretos na pasta `
 | **Data Storage** | Onde os dados ficam guardados (PostgreSQL), regras de persistência e plano de backup. | [docs/data-storage/](docs/data-storage/README.md) |
 | **Data Security** | Senhas seguras (Argon2id), tráfego criptografado (HTTPS) e controle de permissões. | [docs/data-security/](docs/data-security/README.md) |
 | **Data Integration** | Integração Web ↔ API, carga noturna de relatórios e prevenção de erros. | [docs/data-integration/](docs/data-integration/README.md) |
+| **Apresentação PPTX** | Slides executivos prontos da solução (Business Model Canvas, SaaS, RF/RNF, System Design e DER). | [Apresentacao_Cultiva_Plus.pptx](Apresentacao_Cultiva_Plus.pptx) |
 | **Guia de Apresentação** | Roteiro rápido e divisão de falas da equipe para a banca avaliadora. | [docs/guia-apresentacao-equipe.md](docs/guia-apresentacao-equipe.md) |
